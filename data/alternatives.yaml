@@ -645,3 +645,49 @@
       url: https://kaihuri.org/
       supports: []
   verified: false
+
+# --- Web browsers ---------------------------------------------------------
+
+- id: firefox
+  name: Firefox
+  url: https://www.firefox.com/
+  category: browsers
+  headquarters: US
+  ownership: US
+  open_source: true
+  notes:
+    en: Web browser made by Mozilla, an American company owned by a non-profit foundation. It is listed because the software is open source, not because of where it is based. Most of Mozilla's revenue comes from Google, which pays to be the default search engine. You can choose another one in the settings.
+    fr: Navigateur de Mozilla, une entreprise américaine qui appartient à une fondation sans but lucratif. Il figure ici parce que le logiciel est à code source ouvert, et non en raison de son pays d'origine. L'essentiel des revenus de Mozilla vient de Google, qui paie pour être le moteur de recherche par défaut. Vous pouvez en choisir un autre dans les paramètres.
+  sources:
+    - title: mozilla-firefox/firefox (GitHub)
+      url: https://github.com/mozilla-firefox/firefox
+      supports: [open_source]
+    - title: Mozilla Corporation (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Mozilla_Corporation
+      supports: [headquarters, ownership]
+    - title: Firefox Multi-Account Containers (Firefox blog)
+      url: https://www.firefox.com/en-US/blog/introducing-firefox-multi-account-containers/
+      supports: []
+  verified: false
+
+- id: vivaldi
+  name: Vivaldi
+  url: https://vivaldi.com/
+  category: browsers
+  headquarters: NO
+  ownership: NO
+  open_source: false
+  notes:
+    en: Web browser from Vivaldi Technologies, an employee-owned company based in Oslo, Norway. Most of its code is published, but its interface is not, so it does not count as open source here. It is built on Chromium, the same base as Chrome.
+    fr: Navigateur de Vivaldi Technologies, une entreprise d'Oslo, en Norvège, qui appartient à ses employés. La majeure partie de son code est publiée, mais pas son interface; il n'est donc pas considéré ici comme un logiciel à code source ouvert. Il repose sur Chromium, la même base que Chrome.
+  sources:
+    - title: Contact (Vivaldi)
+      url: https://vivaldi.com/contact/
+      supports: [headquarters]
+    - title: Vivaldi Technologies (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Vivaldi_Technologies
+      supports: [headquarters, ownership]
+    - title: Vivaldi browser and open-source (Vivaldi blog)
+      url: https://vivaldi.com/blog/vivaldi-browser-open-source/
+      supports: [open_source]
+  verified: false

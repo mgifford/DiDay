@@ -401,3 +401,31 @@
       - Pour les articles en gros ou difficiles à trouver, cherchez une coopérative canadienne ou un commerce spécialisé avant une place de marché.
       - Annulez Prime une fois le mois terminé et que vous savez ce qui vous a manqué.
   verified: false
+
+- id: browser-without-chrome
+  title:
+    en: Web browsing without Chrome
+    fr: Naviguer sur le web sans Chrome
+  summary:
+    en: Move your bookmarks, passwords and open tabs to Firefox or Vivaldi, and try it for a week before you decide.
+    fr: Transférez vos favoris, vos mots de passe et vos onglets ouverts vers Firefox ou Vivaldi, et faites-en l'essai une semaine avant de décider.
+  minutes: 30
+  difficulty: easy
+  replaces: []
+  alternatives: [firefox, vivaldi]
+  steps:
+    en:
+      - Install Firefox or Vivaldi on your computer. Keep Chrome for now.
+      - Import your bookmarks and passwords from Chrome. Then sign in to a few sites to check that the passwords came across.
+      - Go through the tabs you have open in Chrome. Close the ones you no longer need, and open the rest in the new browser.
+      - If you chose Firefox, add Mozilla's free Multi-Account Containers extension on your computer and open Google in its own container. Each container keeps its cookies apart, so it is harder to connect your Google account to the other sites you visit.
+      - Make the new browser your default, on your phone too, and use it for a week.
+      - If you decide to keep it, delete the Chrome data saved in your Google Account. Then uninstall Chrome from your computer.
+    fr:
+      - Installez Firefox ou Vivaldi sur votre ordinateur. Gardez Chrome pour l'instant.
+      - Importez vos favoris et vos mots de passe depuis Chrome. Connectez-vous ensuite à quelques sites pour vérifier que les mots de passe ont bien été transférés.
+      - Parcourez les onglets ouverts dans Chrome. Fermez ceux dont vous n'avez plus besoin et ouvrez les autres dans le nouveau navigateur.
+      - Si vous avez choisi Firefox, ajoutez sur votre ordinateur l'extension gratuite Multi-Account Containers de Mozilla et ouvrez Google dans son propre conteneur. Chaque conteneur garde ses témoins (cookies) à part; il est donc plus difficile de relier votre compte Google aux autres sites que vous visitez.
+      - Faites-en votre navigateur par défaut, sur votre téléphone aussi, et utilisez-le pendant une semaine.
+      - Si vous décidez de le garder, supprimez les données de Chrome enregistrées dans votre compte Google. Désinstallez ensuite Chrome de votre ordinateur.
+  verified: false

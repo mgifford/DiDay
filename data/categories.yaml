@@ -34,6 +34,10 @@
   name:
     en: Video streaming
     fr: Vidéo en continu
+- id: browsers
+  name:
+    en: Web browsers
+    fr: Navigateurs web
 - id: office
   name:
     en: Office software

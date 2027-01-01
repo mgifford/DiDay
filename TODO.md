@@ -107,7 +107,7 @@ for four audiences:
 
 | Item | Why it matters |
 | --- | --- |
-| **Browser alternatives and a browser recipe** | The site has none, and a real Mastodon report arrived on 2026-11-15 describing exactly this switch (Chrome tabs to Firefox with containers). The "Choose an open browser" theme was deferred in Phase 3 for this reason. |
+| **Review the browser recipe** | Added 2027-01-01 with Firefox and Vivaldi, after two Mastodon posts described this switch (issues #32 and #33). Check the sources and the French. It is attached to October; "Choose an open browser" is still not a theme of its own. |
 | **Canadian co-ops** | `cantrusthosting.coop` blocks automated requests, so it needs a person. `bcca.coop` is a co-op association and a good directory lead. |
 | **B Corporations** | `bcorpdirectory.ca` is the Canadian B Corp directory. See the policy note in `CONTRIBUTING.md`: certification is a legitimate *exception reason* for a US-owned service, not a ranking. |
 | **Audiobooks** | Still no Canadian-owned option; library lending is the honest answer. |

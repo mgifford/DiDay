@@ -11,8 +11,8 @@
 # data/alternatives.yaml and data/cancel.yaml. Text is never copied here.
 #
 # Two of the twelve themes proposed in the roadmap are not here:
-# "Choose an open browser", because no browser is listed yet, and a messaging
-# theme. Messaging now has a recipe, attached to February and May instead.
+# "Choose an open browser" and a messaging theme. Both have recipes now. The
+# browser recipe is attached to October, and messaging to February and May.
 # March is a subscription review, which the cancel list already supports.
 
 - id: own-your-email
@@ -162,8 +162,8 @@
     en: Replace one paid app with an open-source one, and use it for a week before deciding.
     fr: Remplacez une application payante par une application à code source ouvert, et utilisez-la une semaine avant de décider.
   minutes: 45
-  recipes: []
-  alternatives: [nextcloud, navidrome, element]
+  recipes: [browser-without-chrome]
+  alternatives: [firefox, nextcloud, navidrome, element]
 
 - id: rethink-ai-and-data
   month: 11
