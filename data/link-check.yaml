@@ -1,2 +1,6 @@
 # URLs the link checker should skip. Each entry is a plain substring match.
-ignore: []
+# A skipped URL is never checked, so say why, and open it by hand now and then.
+ignore:
+  # CBC refuses automated requests, usually by never answering, which the
+  # checker reports as a broken link (issue #37). Last confirmed 2027-01-01.
+  - https://www.cbc.ca/listen

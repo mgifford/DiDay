@@ -210,6 +210,9 @@ countries:
   NL:
     en: Netherlands
     fr: Pays-Bas
+  NO:
+    en: Norway
+    fr: Norvège
   GB:
     en: United Kingdom
     fr: Royaume-Uni

@@ -49,3 +49,9 @@ test("builds an issue with the post link and no live mentions", () => {
   assert.ok(!issue.body.includes("@firstsunday"));
   assert.ok(issue.body.includes("@\u200bfirstsunday"));
 });
+
+test("takes the title from the first line that is not a mention", () => {
+  const title = (html) => toIssue(status("public", html), catalog).title;
+  assert.equal(title("<p>@reader <br>I moved to Kobo</p><p>@firstsunday</p>"), "Report from Mastodon: I moved to Kobo");
+  assert.equal(title("<p>@firstsunday</p>"), "Report from Mastodon: (no text)");
+});
