@@ -1,5 +1,7 @@
 # difficulty: easy | average | hard
 # Steps are a real sequence, so they render as an ordered list.
+# guides (optional): step-by-step pages on other campaigns' sites, one list per
+# language. Link to them; never copy their text here.
 - id: ebooks-without-amazon
   title:
     en: Reading e-books without Amazon
@@ -100,6 +102,140 @@
       - Suivez à nouveau les mêmes personnes ou organismes. Il n'existe aucun moyen automatique de copier des abonnés entre des plateformes sans lien entre elles, alors cette étape prend du temps.
       - Publiez à la fois sur l'ancien et le nouveau compte pendant quelques semaines, pour laisser à vos abonnés actuels le temps de le remarquer et de vous suivre.
       - Une fois que la plupart de vos contacts habituels ont migré, cessez de publier sur l'ancien compte et mettez à jour sa biographie pour pointer vers le nouveau.
+  guides:
+    en:
+      - title: "Which network for what? (Social Not Sold)"
+        url: https://socialnotsold.org/education/which-network-for-what
+      - title: "Your first week on Mastodon (Social Not Sold)"
+        url: https://socialnotsold.org/education/your-first-week-on-mastodon
+    fr:
+      - title: "Quel réseau pour quel usage\u00a0? (Social Not Sold)"
+        url: https://socialnotsold.org/fr/education/quel-reseau-pour-quel-usage
+      - title: "Votre première semaine sur Mastodon (Social Not Sold)"
+        url: https://socialnotsold.org/fr/education/votre-premiere-semaine-sur-mastodon
+  verified: false
+
+- id: messaging-without-whatsapp
+  title:
+    en: Messaging without WhatsApp
+    fr: La messagerie sans WhatsApp
+  summary:
+    en: Move one group chat to Signal, Jami or Element, and try it for a week before you decide.
+    fr: Déplacez une conversation de groupe vers Signal, Jami ou Element, et faites-en l'essai une semaine avant de décider.
+  minutes: 30
+  difficulty: average
+  replaces: []
+  alternatives: [jami, signal, element]
+  steps:
+    en:
+      - Pick one group to start with, such as your family or a few close friends. Keep WhatsApp for now.
+      - Choose one app together. Signal is usually the easiest change. Jami is maintained in Montreal and needs no phone number. Element suits groups that want permanent rooms.
+      - Install the app, create the group and send the first message yourself. Sit with anyone who finds the setup hard.
+      - Use the new app for that group for a week. Leave a note in the old chat that says where to find you.
+      - After the week, ask the group what was missing. Then keep the app, try another one, or go back.
+      - Once it works, move a second group. Before you delete WhatsApp, export the chats you want to keep and check who can still reach you only there.
+    fr:
+      - Choisissez un groupe pour commencer, comme votre famille ou quelques proches. Gardez WhatsApp pour l'instant.
+      - Choisissez une application ensemble. Signal est souvent le changement le plus facile. Jami est maintenu à Montréal et ne demande pas de numéro de téléphone. Element convient aux groupes qui veulent des salons permanents.
+      - Installez l'application, créez le groupe et envoyez vous-même le premier message. Aidez en personne quiconque trouve l'installation difficile.
+      - Utilisez la nouvelle application avec ce groupe pendant une semaine. Laissez dans l'ancienne conversation une note qui dit où vous trouver.
+      - Après la semaine, demandez au groupe ce qui a manqué. Ensuite, gardez l'application, essayez-en une autre ou revenez en arrière.
+      - Une fois que tout fonctionne, déplacez un deuxième groupe. Avant de supprimer WhatsApp, exportez les conversations à conserver et vérifiez qui ne peut vous joindre que là.
+  guides:
+    en:
+      - title: "How to bring your friends along (Social Not Sold)"
+        url: https://socialnotsold.org/education/how-to-bring-your-friends-along
+      - title: "Which network for what? (Social Not Sold)"
+        url: https://socialnotsold.org/education/which-network-for-what
+      - title: "No, I don't have WhatsApp: one person's story (Social Not Sold)"
+        url: https://socialnotsold.org/stories/no-i-dont-have-whatsapp
+    fr:
+      - title: "Comment emmener vos proches avec vous (Social Not Sold)"
+        url: https://socialnotsold.org/fr/education/comment-emmener-vos-proches-avec-vous
+      - title: "Quel réseau pour quel usage\u00a0? (Social Not Sold)"
+        url: https://socialnotsold.org/fr/education/quel-reseau-pour-quel-usage
+      - title: "Non, je n'ai pas WhatsApp\u00a0: un témoignage (Social Not Sold)"
+        url: https://socialnotsold.org/fr/stories/non-je-nai-pas-whatsapp
+  verified: false
+
+- id: photos-without-instagram
+  title:
+    en: Photo sharing without Instagram
+    fr: Partager des photos sans Instagram
+  summary:
+    en: Keep a copy of your Instagram posts, open a Pixelfed account and share photos there for a week.
+    fr: Conservez une copie de vos publications Instagram, ouvrez un compte Pixelfed et partagez-y des photos pendant une semaine.
+  minutes: 45
+  difficulty: average
+  replaces: []
+  alternatives: [pixelfed]
+  steps:
+    en:
+      - Request a copy of your information in the Instagram settings and download it. Keep that file, whatever you decide next.
+      - Choose a server from the list on the Pixelfed site and create an account. People on other servers can still follow you.
+      - Post three photos, and write a description for each one so that people who use screen readers can take part.
+      - Follow a few people and hashtags. You can follow Mastodon accounts as well as Pixelfed ones.
+      - Put a link to the new account in your Instagram profile, and post new photos on Pixelfed first for a week.
+      - If you want your older posts there too, import them from the file you downloaded.
+      - Expect to find fewer people you know. Decide after the week whether to keep both accounts or only one.
+    fr:
+      - Demandez une copie de vos informations dans les réglages d'Instagram et téléchargez-la. Conservez ce fichier, peu importe la suite.
+      - Choisissez un serveur dans la liste du site de Pixelfed et créez un compte. Les personnes sur d'autres serveurs pourront quand même vous suivre.
+      - Publiez trois photos et rédigez une description pour chacune, afin que les personnes qui utilisent un lecteur d'écran puissent participer.
+      - Suivez quelques personnes et mots-clics. Vous pouvez suivre des comptes Mastodon aussi bien que des comptes Pixelfed.
+      - Ajoutez un lien vers le nouveau compte dans votre profil Instagram et publiez vos nouvelles photos d'abord sur Pixelfed pendant une semaine.
+      - Si vous voulez aussi y retrouver vos anciennes publications, importez-les à partir du fichier téléchargé.
+      - Attendez-vous à trouver moins de gens que vous connaissez. Après la semaine, décidez si vous gardez les deux comptes ou un seul.
+  guides:
+    en:
+      - title: "Which network for what? (Social Not Sold)"
+        url: https://socialnotsold.org/education/which-network-for-what
+      - title: "How to bring your friends along (Social Not Sold)"
+        url: https://socialnotsold.org/education/how-to-bring-your-friends-along
+    fr:
+      - title: "Quel réseau pour quel usage\u00a0? (Social Not Sold)"
+        url: https://socialnotsold.org/fr/education/quel-reseau-pour-quel-usage
+      - title: "Comment emmener vos proches avec vous (Social Not Sold)"
+        url: https://socialnotsold.org/fr/education/comment-emmener-vos-proches-avec-vous
+  verified: false
+
+- id: events-without-facebook
+  title:
+    en: Community events without Facebook
+    fr: Des événements communautaires sans Facebook
+  summary:
+    en: Publish one event on a page anyone can open without an account, and share that link everywhere.
+    fr: Publiez un événement sur une page que tout le monde peut ouvrir sans compte, et partagez ce lien partout.
+  minutes: 45
+  difficulty: average
+  replaces: []
+  alternatives: [mobilizon]
+  steps:
+    en:
+      - Pick one upcoming event, not your whole calendar. A club meeting or a switching session at a library works well.
+      - Look for a Mobilizon server that accepts new groups, and check that its language and rules suit you. If none does, use a page on your own website.
+      - Publish the event with its date, time zone, address, accessibility details and a contact person.
+      - Share that one link by email, on posters and in your newsletter.
+      - If some members are only on Facebook, post the link there too. The details stay on a page that everyone can read.
+      - After the event, ask people how they heard about it. Use the answers to decide where to announce the next one.
+    fr:
+      - Choisissez un seul événement à venir, pas tout votre calendrier. Une réunion de club ou un atelier de transition à la bibliothèque convient bien.
+      - Cherchez un serveur Mobilizon qui accepte de nouveaux groupes, et vérifiez que sa langue et ses règles vous conviennent. Sinon, utilisez une page de votre propre site.
+      - Publiez l'événement avec la date, le fuseau horaire, l'adresse, les renseignements sur l'accessibilité et une personne-ressource.
+      - Partagez ce lien unique par courriel, sur des affiches et dans votre infolettre.
+      - Si certains membres sont seulement sur Facebook, publiez-y aussi le lien. Les détails restent sur une page que tout le monde peut lire.
+      - Après l'événement, demandez aux gens comment ils en ont entendu parler. Leurs réponses vous aideront à choisir où annoncer le prochain.
+  guides:
+    en:
+      - title: "How to bring your friends along (Social Not Sold)"
+        url: https://socialnotsold.org/education/how-to-bring-your-friends-along
+      - title: "Which network for what? (Social Not Sold)"
+        url: https://socialnotsold.org/education/which-network-for-what
+    fr:
+      - title: "Comment emmener vos proches avec vous (Social Not Sold)"
+        url: https://socialnotsold.org/fr/education/comment-emmener-vos-proches-avec-vous
+      - title: "Quel réseau pour quel usage\u00a0? (Social Not Sold)"
+        url: https://socialnotsold.org/fr/education/quel-reseau-pour-quel-usage
   verified: false
 
 - id: music-without-streaming

@@ -39,3 +39,11 @@ eleventyComputed:
   {% include "alternative.njk" %}
 {% endfor %}
 {% endif %}
+
+{% if r.guides %}
+<h2>{{ "guides_heading" | t(lang) }}</h2>
+<ul class="plain">
+  {% for g in r.guides[lang] %}<li><a href="{{ g.url }}" hreflang="{{ lang }}">{{ g.title }}</a></li>{% endfor %}
+</ul>
+<p class="card__meta">{{ "world_note" | t(lang) }}</p>
+{% endif %}

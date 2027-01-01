@@ -101,6 +101,9 @@ options:
 replaces:
   en: Cancels
   fr: Remplace
+guides_heading:
+  en: Guides from other campaigns
+  fr: Guides d'autres campagnes
 how_to_cancel:
   en: How to cancel
   fr: Comment annuler
@@ -346,6 +349,9 @@ refs_schoepflin:
 refs_netherlands:
   en: "Digital Independence (Netherlands)"
   fr: "Indépendance numérique (Pays-Bas)"
+refs_socialnotsold:
+  en: "Social Not Sold: help moving to social networks that do not sell your attention"
+  fr: "Social Not Sold\u00a0: de l'aide pour passer à des réseaux sociaux qui ne vendent pas votre attention"
 refs_github:
   en: "DiDay source code on GitHub"
   fr: "Code source de DiDay sur GitHub"
