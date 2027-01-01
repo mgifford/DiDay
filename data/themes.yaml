@@ -10,10 +10,10 @@
 # `recipes`, `alternatives` and `cancel` are references by id to data/recipes.yaml,
 # data/alternatives.yaml and data/cancel.yaml. Text is never copied here.
 #
-# Two of the twelve themes proposed in the roadmap are not here yet:
+# Two of the twelve themes proposed in the roadmap are not here:
 # "Choose an open browser", because no browser is listed yet, and a messaging
-# theme, because the site covers calls but not chat. Both need content first.
-# March is a subscription review instead, which the cancel list already supports.
+# theme. Messaging now has a recipe, attached to February and May instead.
+# March is a subscription review, which the cancel list already supports.
 
 - id: own-your-email
   month: 1
@@ -42,7 +42,7 @@
     en: Open the settings of the app you use most, and turn off the permissions it does not need.
     fr: Ouvrez les réglages de l'application que vous utilisez le plus et désactivez les autorisations dont elle n'a pas besoin.
   minutes: 15
-  recipes: []
+  recipes: [messaging-without-whatsapp]
   alternatives: [proton-drive, proton-mail]
 
 - id: review-your-subscriptions
@@ -87,8 +87,8 @@
     en: Move one regular call to a tool you choose, and send the new link a week ahead.
     fr: Déplacez un appel régulier vers un outil de votre choix et envoyez le nouveau lien une semaine à l'avance.
   minutes: 15
-  recipes: [calls-without-zoom]
-  alternatives: [element, jitsi-meet]
+  recipes: [calls-without-zoom, messaging-without-whatsapp]
+  alternatives: [element, jitsi-meet, jami, signal]
 
 - id: support-the-open-web
   month: 6
@@ -102,7 +102,7 @@
     en: Pick one open-source project you rely on, and report a bug, fix a translation, or send a donation.
     fr: Choisissez un projet à code source ouvert dont vous dépendez, puis signalez un bogue, corrigez une traduction ou faites un don.
   minutes: 30
-  recipes: []
+  recipes: [photos-without-instagram, social-without-facebook]
   alternatives: [nextcloud, navidrome]
 
 - id: discover-canadian-alternatives
@@ -147,7 +147,7 @@
     en: Invite two people to a session with one recipe, and let everyone leave with one service moved.
     fr: Invitez deux personnes à une séance autour d'une recette, et laissez chacun repartir avec un service de moins.
   minutes: 60
-  recipes: [calls-without-zoom]
+  recipes: [calls-without-zoom, events-without-facebook]
   alternatives: [public-library]
 
 - id: explore-open-source

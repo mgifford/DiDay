@@ -21,3 +21,18 @@
   verified: true
   last_reviewed: 2026-09-29
 
+- id: social-not-sold
+  name: Social Not Sold
+  url:
+    en: https://socialnotsold.org/
+    fr: https://socialnotsold.org/fr
+  country: DE
+  description:
+    en: "A campaign that helps people move from Instagram, X and similar networks to ones that do not sell their attention to advertisers. It asks you to try one network for a week, keep your old accounts, and then tell your story. It is run from Germany by PARAGON Executive Services GmbH, in English, French, German and Spanish. Our messaging, photo and event recipes link to its guides."
+    fr: "Une campagne qui aide à passer d'Instagram, de X et d'autres réseaux semblables à des réseaux qui ne vendent pas votre attention aux annonceurs. Elle vous invite à essayer un réseau pendant une semaine, à garder vos anciens comptes, puis à raconter votre expérience. Elle est gérée depuis l'Allemagne par PARAGON Executive Services GmbH, en anglais, en français, en allemand et en espagnol. Nos recettes sur la messagerie, les photos et les événements renvoient à ses guides."
+  sources:
+    - title: "Legal notice (Social Not Sold)"
+      url: https://socialnotsold.org/legal-notice
+    - title: "Which network for what? (Social Not Sold)"
+      url: https://socialnotsold.org/education/which-network-for-what
+  verified: false

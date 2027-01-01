@@ -4,7 +4,33 @@ Working list for this repository. The phase documents live in `docs/`; this
 file is the short version of what is decided, what is next, and what is
 blocked.
 
-Last updated: 2026-11-15.
+Last updated: 2027-01-01.
+
+---
+
+## 2027 actions from Social Not Sold
+
+[Social Not Sold](https://socialnotsold.org/) is a campaign, run from Germany,
+for leaving Instagram, X and WhatsApp. Its approach fits this site: try one
+network for a week, keep the old accounts, then say how it went. Three recipes
+were added on that model. Each one links to the campaign's guides in the
+reader's language, and its text is our own.
+
+| First Sunday | Theme | Recipe |
+| --- | --- | --- |
+| 2027-02-07 | Protect your privacy | Messaging without WhatsApp |
+| 2027-05-02 | Free your conversations | Messaging without WhatsApp |
+| 2027-06-06 | Support the open web | Photo sharing without Instagram; Social media without Facebook or X |
+| 2027-09-05 | Build digital skills together | Community events without Facebook |
+
+Still open:
+
+- Check the new entries against their sources, then set `verified` and
+  `last_reviewed`.
+- Have a fluent reader review the new French text.
+- Ask the campaign whether it would link back. A maintainer has to do that.
+- The campaign also suggests Friendica (Facebook groups) and Lemmy or Mbin
+  (Reddit). Neither is listed here yet.
 
 ---
 

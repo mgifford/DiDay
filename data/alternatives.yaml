@@ -139,6 +139,27 @@
       supports: [headquarters]
   verified: false
 
+- id: pixelfed
+  name: Pixelfed
+  url: https://pixelfed.org/
+  category: social
+  # A project run on many servers, not a registered company, so there is no
+  # single headquarters or owner to record. Left null rather than guessed.
+  headquarters: null
+  ownership: null
+  open_source: true
+  notes:
+    en: Free software for sharing photos, with no ads and a feed in time order. It runs on many independent servers, and people on Mastodon can follow an account here. The project lists its original server, pixelfed.social, as located in Canada. You will probably find fewer people you already know.
+    fr: Logiciel libre de partage de photos, sans publicité et avec un fil en ordre chronologique. Il fonctionne sur de nombreux serveurs indépendants, et les personnes sur Mastodon peuvent y suivre un compte. Le projet indique que son serveur d'origine, pixelfed.social, se trouve au Canada. Vous y trouverez sans doute moins de gens que vous connaissez déjà.
+  sources:
+    - title: pixelfed/pixelfed (GitHub)
+      url: https://github.com/pixelfed/pixelfed
+      supports: [open_source]
+    - title: Pixelfed servers (Pixelfed)
+      url: https://pixelfed.org/servers
+      supports: []
+  verified: false
+
 - id: bigbluebutton
   name: BigBlueButton
   url: https://bigbluebutton.org/
@@ -552,4 +573,75 @@
     - title: National Capital FreeNet
       url: https://www.ncf.ca/
       supports: [headquarters, ownership]
+  verified: false
+
+# --- Messaging -----------------------------------------------------------
+# Added for the 2027 actions, with the Social Not Sold campaign as the prompt.
+# Element, listed under video calls, also covers chat on the Matrix network.
+
+- id: jami
+  name: Jami
+  url: https://jami.net/
+  category: messaging
+  # Headquarters is that of Savoir-faire Linux, which maintains Jami. No source
+  # read so far states who owns the company, so ownership is null.
+  headquarters: CA
+  ownership: null
+  open_source: true
+  notes:
+    en: Free software for encrypted messages and calls, maintained by Savoir-faire Linux of Montreal. It needs no phone number or email address, and no central server. Because of that, a message can wait until a device that has it and yours are both online.
+    fr: Logiciel libre de messages et d'appels chiffrés, maintenu par Savoir-faire Linux, de Montréal. Il ne demande ni numéro de téléphone ni adresse de courriel, et n'a pas de serveur central. Un message peut donc attendre qu'un appareil qui l'a reçu et le vôtre soient en ligne en même temps.
+  sources:
+    - title: Jami (official site)
+      url: https://jami.net/
+      supports: [open_source]
+    - title: Savoir-faire Linux (Wikidata)
+      url: https://www.wikidata.org/wiki/Q3474602
+      supports: [headquarters]
+    - title: Jami FAQ (Jami documentation)
+      url: https://docs.jami.net/en_US/user/faq.html
+      supports: []
+  verified: false
+
+- id: signal
+  name: Signal
+  url: https://signal.org/
+  category: messaging
+  headquarters: US
+  ownership: US
+  open_source: true
+  notes:
+    en: Encrypted messages and calls, run by an American non-profit that lives on donations. It is listed because the software is open source, not because of where it is based. It is usually the easiest change from WhatsApp, but you sign up with a phone number and Signal runs the only service.
+    fr: Messages et appels chiffrés, gérés par un organisme américain sans but lucratif qui vit de dons. Il figure ici parce que le logiciel est à code source ouvert, et non en raison de son pays d'origine. C'est souvent le changement le plus facile depuis WhatsApp, mais l'inscription exige un numéro de téléphone et Signal exploite le seul service.
+  sources:
+    - title: signalapp/Signal-Android (GitHub)
+      url: https://github.com/signalapp/Signal-Android
+      supports: [open_source]
+    - title: Signal Technology Foundation
+      url: https://signalfoundation.org/
+      supports: [ownership]
+    - title: Signal Foundation (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Signal_Foundation
+      supports: [headquarters, ownership]
+  verified: false
+
+# --- Community events ----------------------------------------------------
+
+- id: mobilizon
+  name: Mobilizon
+  url: https://mobilizon.org/
+  category: events
+  headquarters: null
+  ownership: null
+  open_source: true
+  notes:
+    en: Free software for publishing events and running groups, created by Framasoft in France and developed since 2024 by the association Kaihuri. Visitors can read an event page without an account. Its home page names no server in Canada, so check who uses it near you first.
+    fr: Logiciel libre pour publier des événements et animer des groupes, créé par Framasoft, en France, et développé depuis 2024 par l'association Kaihuri. On peut lire la page d'un événement sans compte. Sa page d'accueil ne nomme aucun serveur au Canada, alors vérifiez d'abord qui l'utilise près de chez vous.
+  sources:
+    - title: kaihuri/mobilizon (Framagit)
+      url: https://framagit.org/kaihuri/mobilizon
+      supports: [open_source]
+    - title: Kaihuri
+      url: https://kaihuri.org/
+      supports: []
   verified: false

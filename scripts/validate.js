@@ -150,6 +150,17 @@ for (const r of c.recipes) {
   if (r.steps?.en?.length !== r.steps?.fr?.length) {
     errors.push(`${where}: English and French have a different number of steps`);
   }
+  if (r.guides) {
+    for (const lang of langs) {
+      if (!r.guides[lang]?.length) errors.push(`${where}: missing "${lang}" guides`);
+      for (const g of r.guides[lang] || []) {
+        if (!g.title || !g.url?.startsWith("https://")) errors.push(`${where}.guides.${lang}: each guide needs a title and a https url`);
+      }
+    }
+    if (r.guides.en?.length !== r.guides.fr?.length) {
+      errors.push(`${where}: English and French have a different number of guides`);
+    }
+  }
 }
 
 // Monthly themes: one per month number, both languages, real references.

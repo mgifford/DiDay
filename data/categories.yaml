@@ -18,10 +18,18 @@
   name:
     en: Social media
     fr: Réseaux sociaux
+- id: messaging
+  name:
+    en: Messaging
+    fr: Messagerie
 - id: calls
   name:
     en: Video calls
     fr: Appels vidéo
+- id: events
+  name:
+    en: Community events
+    fr: Événements communautaires
 - id: video
   name:
     en: Video streaming
